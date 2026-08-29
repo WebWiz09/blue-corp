@@ -85,7 +85,7 @@ export default function ContactForm() {
               <div>
                 <a
                   id="calendly-booking-link"
-                  href="https://calendly.com/bluecorp" // Replace with actual Calendly URL placeholder
+                  href="http://calendly.com/blue-corp" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#1E6BFF] text-white text-xs font-bold uppercase tracking-wider hover:bg-white hover:text-black hover:scale-105 transition-all duration-300 cursor-pointer shadow-lg group"
@@ -95,7 +95,6 @@ export default function ContactForm() {
                   <ArrowRight className="w-4 h-4 text-white group-hover:text-black group-hover:translate-x-1 transition-transform" />
                 </a>
                 <p className="text-[10px] text-neutral-500 font-mono mt-1.5 ml-1">
-                  REPLACE WITH ACTUAL CALENDLY URL
                 </p>
               </div>
 
